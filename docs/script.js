@@ -1,30 +1,14 @@
-let slideIndex = 1;
-showSlides(slideIndex);
+function loadPuzzle(clickedButton, puzzleURL) {
+  // update iframe src to load the puzzle
+  const iframe = document.getElementById("puzzle-frame");
+  iframe.src = puzzleURL;
 
-// Next/previous controls
-function plusSlides(n) {
-  showSlides(slideIndex += n);
-}
-
-// Thumbnail image controls
-function currentSlide(n) {
-  showSlides(slideIndex = n);
-}
-
-function showSlides(n) {
-  let i;
-  let slides = document.getElementsByClassName("mySlides");
-  let dots = document.getElementsByClassName("dot");
-  if (n > slides.length) {slideIndex = 1}
-  if (n < 1) {slideIndex = slides.length}
-  for (i = 0; i < slides.length; i++) {
-    slides[i].style.display = "none";
-  }
-  for (i = 0; i < dots.length; i++) {
-    dots[i].className = dots[i].className.replace(" active", "");
-  }
-  slides[slideIndex-1].style.display = "block";
-  dots[slideIndex-1].className += " active";
+  // update button styles
+  const buttons = document.querySelectorAll(".puzzle-btn");
+  buttons.forEach((btn) => {
+    btn.classList.remove("active");
+  });
+  clickedButton.classList.add("active");
 }
 
 // // Create a 10x10 grid of clickable elements
