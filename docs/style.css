@@ -38,16 +38,16 @@
   .burger-btn {
     display: block;
   }
-}
 
-/* push the sidebar off-screen when hidden */
-.sidebar {
+  /* push the sidebar off-screen when hidden */
+  .sidebar {
   left: -200px; /* Move the sidebar off-screen */
   padding-top: 65px;
-}
+  }
 
-.sidebar.open {
+  .sidebar.open {
   left: 0; /* Slide the sidebar back into view */
+  }
 }
 
 /* The navigation menu links */
