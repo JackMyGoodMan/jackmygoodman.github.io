@@ -32,17 +32,25 @@
       <div class="puzzle">
         <!-- Puzzle Selection -->
          <div class="puzzle-tabs">
-          <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle_play/10/10/2/0g20i0gq90j9cia2l00gsg3vfgjgccg24e1p')">Stars Easy</button>
-          <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle_play/9/9/2/31hri204p3h2p106sji884bo4omti0')">Stars Medium</button>
-          <button class="puzzle-btn" onclick="loadPuzzle(this, '')">Stars Hard (doesnt exist yet)</button>
-         </div>
-        <!-- Puzzle Display -->
-        <iframe 
-          id="puzzle-frame"
-          class="puzzle-frame"
-          src=""
-          title="Puzzle Frame">
-        </iframe>
+          <div class="stars">
+            <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle_play/10/10/2/0g20i0gq90j9cia2l00gsg3vfgjgccg24e1p')">Stars Easy</button>
+            <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle_play/9/9/2/31hri204p3h2p106sji884bo4omti0')">Stars Medium</button>
+            <button class="puzzle-btn" onclick="loadPuzzle(this, '')">N/A</button>
+          </div>
+        </div>
+        <div class="fields">
+          <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?lightshadow_play/6/5/g-12h67m5mdh5gai')">Fields Easy</button>
+          <button class="puzzle-btn" onclick="loadPuzzle(this, '')">N/A</button>
+          <button class="puzzle-btn" onclick="loadPuzzle(this, '')">N/A</button>
+        </div>
+      </div>
+      <!-- Puzzle Display -->
+      <iframe 
+        id="puzzle-frame"
+        class="puzzle-frame"
+        src=""
+        title="Puzzle Frame">
+      </iframe>
 
       <script src="script.js"></script>
     </div>
