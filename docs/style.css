@@ -121,7 +121,7 @@
 }
 
 
-/*-- GRID --*/
+/*-- GRID
 .grid { margin:1em auto; border-collapse:collapse }
 .grid td {
     cursor:pointer;
@@ -139,3 +139,4 @@
 .grid td.cross {
   background-color:lightblue;
 }
+--*/
