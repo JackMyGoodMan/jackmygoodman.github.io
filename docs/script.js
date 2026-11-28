@@ -1,3 +1,8 @@
+function toggleSidebar() {
+  const sidebar = document.getElementById("sidebar");
+  sidebar.classList.toggle("open");
+}
+
 function loadPuzzle(clickedButton, puzzleURL) {
   // update iframe src to load the puzzle
   const iframe = document.getElementById("puzzle-frame");
