@@ -4,16 +4,22 @@ function toggleSidebar() {
 }
 
 function loadPuzzle(clickedButton, puzzleURL) {
-  // update iframe src to load the puzzle
   const iframe = document.getElementById("puzzle-frame");
-  iframe.src = puzzleURL;
+  if (puzzleURL == "")
+  {
+    iframe.setAttribute("class", "puzzle-frame-hidden")
+  }
+  else{
+    iframe.setAttribute("class", "puzzle-frame")
+    iframe.src = puzzleURL;
 
-  // update button styles
-  const buttons = document.querySelectorAll(".puzzle-btn");
-  buttons.forEach((btn) => {
-    btn.classList.remove("active");
-  });
-  clickedButton.classList.add("active");
+    // update button styles
+    const buttons = document.querySelectorAll(".puzzle-btn");
+    buttons.forEach((btn) => {
+      btn.classList.remove("active");
+    });
+    clickedButton.classList.add("active");
+  }
 }
 
 if (document.getElementById('sidebar'))
