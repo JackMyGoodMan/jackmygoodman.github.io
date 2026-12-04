@@ -16,6 +16,15 @@ function loadPuzzle(clickedButton, puzzleURL) {
   clickedButton.classList.add("active");
 }
 
+if (document.getElementById('sidebar'))
+{
+  fetch('sidebar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('siderbar').innerHTML = data;
+  });
+}
+
 // // Create a 10x10 grid of clickable elements
 // var lastClicked;
 // var grid = clickableGrid(10,10,function(el,row,col,i){
