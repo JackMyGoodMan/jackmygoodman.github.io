@@ -1,5 +1,5 @@
 function toggleSidebar() {
-  const sidebar = document.getElementById("sidebar");
+  const sidebar = document.getElementById("sourceSidebar");
   sidebar.classList.toggle("open");
 }
 
