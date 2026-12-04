@@ -18,7 +18,7 @@ function loadPuzzle(clickedButton, puzzleURL) {
 
 if (document.getElementById('sidebar'))
 {
-  fetch('sidebar.html')
+  fetch('https://jackmygoodman.github.io/sidebar.html')
   .then(response => response.text())
   .then(data => {
     document.getElementById('sidebar').innerHTML = data;
