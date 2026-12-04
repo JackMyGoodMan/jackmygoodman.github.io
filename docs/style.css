@@ -79,7 +79,7 @@
   text-align: center;
 }
 
-.puzzle-tabs {
+.puzzle-btn-area {
   display: flex;
   justify-content: center;
   gap: 12px;
