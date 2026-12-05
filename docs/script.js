@@ -1,25 +1,36 @@
+  sidebar.classList.toggle("open");
+
 function toggleSidebar() {
   const sidebar = document.getElementById("sourceSidebar");
   sidebar.classList.toggle("open");
+  main.classList.toggle("no-offset");
 }
 
 function loadPuzzle(clickedButton, puzzleURL) {
-  const iframe = document.getElementById("puzzle-frame");
-  if (puzzleURL == "")
-  {
-    iframe.setAttribute("class", "puzzle-frame-hidden")
-  }
-  else{
-    iframe.setAttribute("class", "puzzle-frame")
+    const sectionDiv = clickedButton.closest(".stars, .fields");
+    
+    const wrapper = sectionDiv.querySelector(".puzzle-display");
+    const iframe = wrapper.querySelector("iframe");
+    
+    wrapper.classList.remove("puzzle-frame-hidden");
     iframe.src = puzzleURL;
-
-    // update button styles
-    const buttons = document.querySelectorAll(".puzzle-btn");
-    buttons.forEach((btn) => {
-      btn.classList.remove("active");
+    
+    sectionDiv.querySelectorAll(".puzzle-btn").forEach((btn) => {
+        btn.classList.remove("active");
     });
     clickedButton.classList.add("active");
-  }
+}
+
+function closePuzzle(closeButton) 
+{
+    const display = closeButton.closest("div");
+    const iframe = display.querySelector("iframe");
+    
+    display.classList.add("puzzle-frame-hidden");
+    iframe.src = "";
+    
+    const sectionDiv = closeButton.closest(".stars, .fields");
+    sectionDiv.querySelectorAll(".puzzle-btn").forEach((btn) => {btn.classList.remove("active");});
 }
 
 if (document.getElementById('sidebar'))

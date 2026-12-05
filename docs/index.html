@@ -22,28 +22,53 @@
 
       <div class="puzzle">
         <!-- Puzzle Selection -->
-         <div class="puzzle-btn-area">
           <div class="stars">
+            <h2>Stars</h2>
+            <h3>Rules:</h3>
+            <ol style="list-style-position: inside; padding-left: 0;">
+                <li>Place 2 Stars in every Row, Column and Reigion</li>
+                <li>Stars cannot be placed within a "kings move" of annother Star</li>
+            </ol>
             <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle_play/10/10/2/0g20i0gq90j9cia2l00gsg3vfgjgccg24e1p')">Stars Easy</button>
             <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle_play/9/9/2/31hri204p3h2p106sji884bo4omti0')">Stars Medium</button>
             <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle/13/13/2/010141614h4840op268ha1o24gh22c8003c1u0r0ftuodt3g0009tkvpc0s887f0')">Stars Hard</button>
+          <!-- Puzzle Display -->
+          <div class="puzzle-display puzzle-frame-hidden">
+              <br>
+              <iframe 
+                id="puzzle-frame-s"
+                class="puzzle-frame"
+                src=""
+                title="Puzzle Frame">
+              </iframe>
+              <br>
+              <button class="close-btn" onclick="closePuzzle(this)">Close Puzzle</button>
           </div>
         </div>
         <div class="fields">
+            <h2>Fields</h2>
+            <h3>Rules:</h3>
+            <ol style="list-style-position: inside; padding-left: 0;">
+                <li>Number clues dictacte the size of the Reigion it belongs to</li>
+                <li>2 Reigions of the same Colour may not touch Orthagonally</li>
+            </ol>
           <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?lightshadow_play/6/5/g-12h67m5mdh5gai')">Fields Easy</button>
           <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?lightshadow_play/9/8/iblakajblaj1geiblakfjbh6iam')">Fields Medium</button>
           <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?lightshadow_play/10/8/q-19g0h6o7g-13iev99gdtfi2m6')">Fields Hard</button>
+              <!-- Puzzle Display -->
+              <div class="puzzle-display puzzle-frame-hidden">
+          <br>
+          <iframe 
+            id="puzzle-frame-f"
+            class="puzzle-frame-hidden"
+            src=""
+            title="Puzzle Frame">
+          </iframe>
+          <br>
+          <button class="close-btn" onclick="closePuzzle(this)">Close Puzzle</button>
+          </div>
         </div>
       </div>
-      <!-- Puzzle Display -->
-      <br>
-      <iframe 
-        id="puzzle-frame"
-        class="puzzle-frame-hidden"
-        src=""
-        title="Puzzle Frame">
-      </iframe>
-      <br>
       <div class="puzzle-btn-area">
         <button class="puzzle-btn" onclick="loadPuzzle(this, '')">Close Puzzle</button>
       </div>
