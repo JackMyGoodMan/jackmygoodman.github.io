@@ -1,1 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logic Puzzles - Jack Usher</title>
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <div id="header"></div>
 
+    <main class="container project-detail">
+      <a href="../" class="back-link">&larr; Back to all projects</a>
+
+      <header class="project-header">
+        <h1>Logic Puzzles</h1>
+        <p class="lead">My own puzzles inspired by Inkwell Games</p>
+        <div class="project-tags">
+          <span class="project-meta">Role: Puzzle Designer</span>
+          <span class="project-meta">Engine: puzz.link &amp; paper</span>
+          <span class="project-meta">Context: Student</span>
+        </div>
+      </header>
+
+      <!-- Puzzle Selection -->
+      <br />
+      <h2>
+        Press the buttons bellow to play!<br />
+        Answers at the bottom of the page, if you get stuck.<br /><br />
+      </h2>
+      <div class="stars">
+        <h2>Stars</h2>
+        <h3>Rules:</h3>
+        <ol style="list-style-position: inside; padding-left: 0;">
+          <li>Place 2 Stars in every Row, Column and Reigion.</li>
+          <li>
+            Stars cannot be placed adjacent to eachother, including diagonals.
+          </li>
+        </ol>
+        <button
+          class="puzzle-btn"
+          onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle_play/10/10/2/0g20i0gq90j9cia2l00gsg3vfgjgccg24e1p')"
+        >
+          Stars Easy
+        </button>
+        <button
+          class="puzzle-btn"
+          onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle_play/9/9/2/31hri204p3h2p106sji884bo4omti0')"
+        >
+          Stars Medium
+        </button>
+        <button
+          class="puzzle-btn"
+          onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle/13/13/2/010141614h4840op268ha1o24gh22c8003c1u0r0ftuodt3g0009tkvpc0s887f0')"
+        >
+          Stars Hard
+        </button>
+        <!-- Puzzle Display -->
+        <div class="puzzle-display puzzle-frame-hidden">
+          <br />
+          <iframe
+            id="puzzle-frame-s"
+            class="puzzle-frame"
+            src=""
+            title="Puzzle Frame"
+          ></iframe>
+          <br />
+          <center>
+            <button class="close-btn" onclick="closePuzzle(this)">
+              Close Puzzle
+            </button>
+          </center>
+        </div>
+      </div>
+      <div class="fields">
+        <br />
+        <h2>Fields</h2>
+        <h3>Rules:</h3>
+        <ol style="list-style-position: inside; padding-left: 0;">
+          <li>Every cell on the board needs to be coloured.</li>
+          <li>
+            The number clues dictate how large the region of same coloured cells
+            is, including itself.
+          </li>
+          <li>
+            2 regions of the same colour may not touch orthogonally, they may
+            touch diagonally.
+          </li>
+        </ol>
+        <button
+          class="puzzle-btn"
+          onclick="loadPuzzle(this, 'https://puzz.link/p?lightshadow_play/6/5/g-12h67m5mdh5gai')"
+        >
+          Fields Easy
+        </button>
+        <button
+          class="puzzle-btn"
+          onclick="loadPuzzle(this, 'https://puzz.link/p?lightshadow_play/9/8/iblakajblaj1geiblakfjbh6iam')"
+        >
+          Fields Medium
+        </button>
+        <button
+          class="puzzle-btn"
+          onclick="loadPuzzle(this, 'https://puzz.link/p?lightshadow_play/10/8/q-19g0h6o7g-13iev99gdtfi2m6')"
+        >
+          Fields Hard
+        </button>
+        <!-- Puzzle Display -->
+        <div class="puzzle-display puzzle-frame-hidden">
+          <br />
+          <iframe
+            id="puzzle-frame-f"
+            class="puzzle-frame"
+            src=""
+            title="Puzzle Frame"
+          ></iframe>
+          <br />
+          <center>
+            <button class="close-btn" onclick="closePuzzle(this)">
+              Close Puzzle
+            </button>
+          </center>
+        </div>
+      </div>
+      <br />
+
+      <!-- Banner Image
+      <div class="project-hero-image">
+        <img src="./cover.jpg" alt="Gameplay screenshot" />
+      </div> -->
+
+      <!-- Info -->
+      <section class="project-body">
+        <div class="project-section">
+          <br />
+          <h2>Overview</h2>
+          <p>
+            This project was for my third year of university, I was inspired by
+            companies like Inkwell Games and wanted to learn what goes into
+            setting puzzles like these, since I am interested in that as a
+            career path.<br />
+            <br />
+            I intended to Make an easy, medium, and hard variation of 3
+            different puzzle types but due to balancing other university
+            projects and Learning HTML for this website I had to reduce the
+            scope too 2 puzzles Stars, and Fields.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <br />
+          <h2>My Role</h2>
+          <p>
+            At the start of this project I reached out to Inkwell games for
+            advice on best practices, they pointed me towards their interviews
+            with their designers. After reading that I noted that I should start
+            with one gimmick or cool trick that I want to try to build the
+            puzzle around. <br />
+            <br />
+            Before I started designing stars puzzles I set out documenting every
+            implicit rule I could think of. An example of this, would be a
+            region that is 3 cells big must be a straight line with both stars
+            at the end. This is because stars cannot neighbour each other even
+            diagonally. Since that is generally the first thing that players
+            figure out about the puzzle I decided to use that as the basis for
+            my easy stars puzzle. I built my medium puzzle around the "regions
+            per row" rule, I used that same rule as well as large open areas
+            where there aren't many clues to create the hard stars puzzle.<br />
+            <br />
+            In my experience of solving fields puzzles, the difficulty less so
+            comes from the tricks and more how far you need to look ahead into
+            the puzzle to see the trick. because of this I tried to have each
+            puzzle require 1 step more looking ahead than the last. as well as
+            this i did experiment with rules like when a region only has 2 paths
+            to grow and a cell neighbours both paths so that cell must be in a
+            different region.
+          </p>
+        </div>
+
+        <div class="project-section">
+          <br />
+          <h2>Key Takeaways</h2>
+          <ul>
+            <li>
+              Designing these puzzles was a lot of fun and is definetly somthing
+              i would like to do more of.
+            </li>
+            <li>
+              I think my aproach to stars resulted in better puzzles than my
+              fields.
+            </li>
+            <li>
+              I learned alot about balencing workloads towards the end of this
+              project.
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <div id="footer"></div>
+    <script src="../../script.js"></script>
+  </body>
+</html>
