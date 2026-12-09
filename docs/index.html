@@ -1,90 +1,36 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
   <head>
-    <title>Portfolio</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jack Usher</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body style="background-color:#00A7E1;">
-    <div id = "sidebar"></div>
-    <!-- Page Content -->
-    <div class="main">
-      <center>
-        <!--Title & links-->
-        <h1 style="color:#EBEBEB;">Portfolio</h1>
-        <a href="https://jackmygooman.itch.io/" target="_blank" style="color:#FFA630;"> <b><img src="/images/Itch/itchio-logo-textless-black.png" width="28" height="25" alt="Itch Logo"></b></a>
-        <a href="https://www.linkedin.com/in/jack-usher-85a818365/" target="_blank" style="color:#FFA630;"> <b><img src="\images\LinkedIn\LI-In-Bug.png" width="29" height="25" alt="LinkedIn Logo"></b></a>
-        <h2 style="color:#EBEBEB;">Featured Piece - Logic Puzzles</h2>
-      </center>
-      <div class="puzzle">
-        <!-- Puzzle Selection -->
-        <div class="stars">
-          <h2>Stars</h2>
-          <h3>Rules:</h3>
-          <ol style="list-style-position: inside; padding-left: 0;">
-            <li>Place 2 Stars in every Row, Column and Reigion</li>
-            <li>Stars cannot be placed within a "kings move" of annother Star</li>
-          </ol>
-          <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle_play/10/10/2/0g20i0gq90j9cia2l00gsg3vfgjgccg24e1p')">Stars Easy</button>
-          <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle_play/9/9/2/31hri204p3h2p106sji884bo4omti0')">Stars Medium</button>
-          <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?starbattle/13/13/2/010141614h4840op268ha1o24gh22c8003c1u0r0ftuodt3g0009tkvpc0s887f0')">Stars Hard</button>
-          <!-- Puzzle Display -->
-          <div class="puzzle-display puzzle-frame-hidden">
-            <br>
-            <iframe id="puzzle-frame-s" class="puzzle-frame" src="" title="Puzzle Frame"></iframe>
-            <br>
-            <button class="close-btn" onclick="closePuzzle(this)">Close Puzzle</button>
-          </div>
-        </div>
-        <div class="fields">
-          <h2>Fields</h2>
-          <h3>Rules:</h3>
-          <ol style="list-style-position: inside; padding-left: 0;">
-            <li>Number clues dictacte the size of the Reigion it belongs to</li>
-            <li>2 Reigions of the same Colour may not touch Orthagonally</li>
-          </ol>
-          <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?lightshadow_play/6/5/g-12h67m5mdh5gai')">Fields Easy</button>
-          <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?lightshadow_play/9/8/iblakajblaj1geiblakfjbh6iam')">Fields Medium</button>
-          <button class="puzzle-btn" onclick="loadPuzzle(this, 'https://puzz.link/p?lightshadow_play/10/8/q-19g0h6o7g-13iev99gdtfi2m6')">Fields Hard</button>
-          <!-- Puzzle Display -->
-          <div class="puzzle-display puzzle-frame-hidden">
-            <br>
-            <iframe id="puzzle-frame-f" class="puzzle-frame-hidden" src="" title="Puzzle Frame"></iframe>
-            <br>
-            <button class="close-btn" onclick="closePuzzle(this)">Close Puzzle</button>
-          </div>
-        </div>
-      </div>
-      <div class="puzzle-btn-area">
-        <button class="puzzle-btn" onclick="loadPuzzle(this, '')">Close Puzzle</button>
-      </div>
-      <center>
-        <div>
-          <p>
-            TO DO: <br>
-            - supply rules to puzzles <br>
-            - what is the puzzle project<br>
-            - why am i doing it<br>
-            - how did i do it<br>
-            - make about Page<br>
-            - make contact Page<br>
-            - add other projects too portfolio Page<br>
-            - describe my role in each project<br>
+  <body>
+    <div id="header"></div>
+
+    <main class="container">
+      <!-- Hero / Intro Section -->
+      <section class="intro">
+        <div class="intro-text">
+          <h1>Hi! I'm Jack Usher</h1>
+          <p class="lead">
+            I design puzzles and systems that require some thought.
           </p>
+          <p class="bio">A longer description</p>
         </div>
-        <br>
-        <br>
-        <div>
-          <iframe frameborder="0" src="https://itch.io/embed/3301785" width="552" height="167"><a href="https://fozzie9205.itch.io/milo-and-moss">Milo &amp; Moss by Fozzie9205, MaybeHazza, JayMiester, cobides, shibbled, JackMyGoodMan, TE316576</a></iframe>
-          <br>
-          <iframe frameborder="0" src="https://itch.io/embed/3902703" width="552" height="167"><a href="https://coderonan.itch.io/pumpkidex">Pumpkidex by code.ronan, 2close2the2unn, JackMyGoodMan, monetti_w, fireboundfox</a></iframe>
-          <br>
-          <iframe frameborder="0" src="https://itch.io/embed/4217486" width="552" height="167"><a href="https://jackmygooman.itch.io/early-bird">Early Bird by JackMyGoodMan, Royal Pain, HazzaMakingMusic</a></iframe>
-          <br>
-          <iframe frameborder="0" src="https://itch.io/embed/3990904" width="552" height="167"><a href="https://jackmygooman.itch.io/rocky-clicker">Rocky Clicker by JackMyGoodMan</a></iframe>
+        <div class="intro-image">
+          <img src="/images/PhotoOfMe.jpg" alt="Portrait" />
         </div>
-      </center>
-      <script src="script.js"></script>
-    </div>
+      </section>
+      <section class="projects-section">
+        <h2 class="section-title">Selected projects</h2>
+        <div id="projectGrid"></div>
+      </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="script.js"></script>
   </body>
 </html>
