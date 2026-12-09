@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Jack Usher</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div id="header"></div>
+
+    <main class="container page-content">
+      <div class="contact-layout">
+        <!-- Left Column: Direct Info & Links -->
+        <div class="contact-info">
+          <h1>Get in Touch</h1>
+          <p class="lead">somthing catchy</p>
+          <p class="bio">bio/directions</p>
+
+          <div class="direct-contact-box">
+            <p class="lead">Direct Email</p>
+            <p class="email-display" id="email-text">jackusher@gmail.com</p>
+            <button type="button" class="btn-pill btn-blue" id="copy-email-btn">
+              Copy email
+            </button>
+          </div>
+
+          <div class="contact-socials">
+            <a
+              href="https://jackmygooman.itch.io/"
+              target="_blank"
+              rel="noopener"
+              >Itch.io</a
+            >
+            <a
+              href="https://www.linkedin.com/in/jack-usher-85a818365/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+            <a
+              href="https://github.com/JackMyGoodMan"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >
+          </div>
+        </div>
+
+        <form
+          class="contact-form"
+          action="https://formspree.io/f/xjyrgrbl"
+          method="POST"
+        >
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Jack Usher"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="example@gmail.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Write the contents of your message here."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-pill">Send Message</button>
+        </form>
+      </div>
+    </main>
+
+    <div id="footer"></div>
+    <script src="../script.js"></script>
+
+    <!-- Tiny script for the Copy Email button -->
+    <script>
+      const copyBtn = document.getElementById("copy-email-btn");
+      const emailText = document.getElementById("email-text").textContent.trim();
+      if (copyBtn) {
+        copyBtn.addEventListener("click", () => {
+          navigator.clipboard.writeText(emailText);
+          copyBtn.textContent = "Copied!";
+          setTimeout(() => {
+            copyBtn.textContent = "Copy email address";
+          }, 2000);
+        });
+      }
+    </script>
+  </body>
+</html>
